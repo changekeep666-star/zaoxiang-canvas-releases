@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "cc.zaoxiang.canvas",
+  "version": "0.1.13",
+  "hash": "2oya4z87s718g",
+  "minShellVersion": "0.1.4",
+  "publishedAt": "2026-12-03T18:15:43.542Z",
+  "critical": false,
+  "releaseNotes": "## 造像画布 v0.1.13 更新说明\n\n- 全新统一视频与图片创作引擎升级：全面接入新一代视频、图片与对话模型能力，支持首尾帧、多图/视频/音频参考与自适应画幅；参考素材直传更快速稳定，并自动为旧画布中的历史模型平滑映射最新可用版本，确保老项目 100% 兼容。\n- 智能网络通道与生成可靠性全面增强：自动择优选择最快直连线路并在异常时无感切换备用线路；优化并发出图与视频落盘防冲突、防重复扣费机制，细化余额提醒与通道繁忙分流提示，避免误报。\n- 全软件深度修复与性能优化：新增画布外部变更实时同步与冲突一键恢复条，生图与 3D 节点复制粘贴完整保留提示词与参数；新增文本节点生成中断、3D 离屏缩略图防崩溃队列、多级缩略图与大素材零冗余内存传输，并修复桌面端连接切换、更新异常自动回滚重启及多语言显示等数十项细节问题。",
+  "tag": "v0.1.13",
+  "hot": {
+    "modules": {
+      "app-core": {
+        "file": "app-core-105d1819c565.zxhot",
+        "sha256": "105d1819c565b09adc68e0e96bb38ebc4bf471ff5608cd56802e148f8c749e6f",
+        "bytes": 7889398,
+        "signature": "WEqSSwVzZ/9waESv7+xQv+bTLMFqEQOVoDo9FtnaJUK+t2/aFbCAvBhLiq8dYRBLoWwfCPQo3IjcgHwiRIspBg=="
+      },
+      "web-ui": {
+        "file": "web-ui-6e212e33a801.zxhot",
+        "sha256": "6e212e33a801d26185a439246c967db8c30e6db1e9d25da934575f94b10c9bf0",
+        "bytes": 5504200,
+        "signature": "/cHfxekuKjW61S/m1Xk26xsqC6NwkO/HzTaGdB1f+R2ZVml/vU8bBEuQ0do/4WdpDGzeBqoaE92t5bZFXk/QBw=="
+      },
+      "plugins": {
+        "file": "plugins-0a84cb5092bd.zxhot",
+        "sha256": "0a84cb5092bd6b5b7fc7c75890395c65686ed965e2817787aa68f5cc19fc54bd",
+        "bytes": 5502150,
+        "signature": "5ZEGG5c0TYkO4tHyJRW4hzedHMhg4KyUZuVNNDoZry4br9mTu4eg5MX/oe6hASFI8sNZQTuNuwXan/fEQmH9Ag=="
+      },
+      "mcp": {
+        "file": "mcp-8d300cd036d1.zxhot",
+        "sha256": "8d300cd036d1a470e7dc6b88690125a2336ceb12e19c9c52462f918f9c506ef9",
+        "bytes": 330340,
+        "signature": "IL2x0CiCII/Z+86LELFTmv55JC/NhI4PFU0ezD/lt14KV4li8twUKXX6prjnDsB56YOZFX48YQP1a53ukfA1Dw=="
+      }
+    }
+  },
+  "shells": {
+    "darwin-arm64": {
+      "file": "zaoxiang-canvas-0.1.13-mac-arm64.zip",
+      "sha256": "a191835f96f8b1be7f8a4ce0c88355ea736505a20772d63046dd8e39d1e598e9",
+      "bytes": 77153009,
+      "signature": "nOW/LxAbdeRbDiTBf23YRwqpL82PPLVJq6CuGVro26pi9BsopxIVMr/Exw3Cs0QHNNYedyqlHMBqy3l5sSrTAg=="
+    },
+    "darwin-x64": {
+      "file": "zaoxiang-canvas-0.1.13-mac-x64.zip",
+      "sha256": "0417bf0b9ee2399d431729a1b9523b40891b84b9dd3ce8160def1e19aa6b98ca",
+      "bytes": 80197879,
+      "signature": "HY1s9FiCsO3xDZazzGhbKjZIdndzXxQUeR83zWTXc6hJAyaDJqIJu/Fj3m9dXxwyOnhpTVs/QvVRTF5v3y9ZBQ=="
+    },
+    "win32-x64-setup": {
+      "file": "zaoxiang-canvas-0.1.13-Setup.exe",
+      "sha256": "565556fb0c9e0be420fb4fc007f507194d6d2e71dab2ad726aa0c64c91da57a5",
+      "bytes": 32206504,
+      "signature": "/WyYE2z2X0uLuNjmVOc48UDEqY0RRSs50S6qietIvPngMIIDM32UXSILSXL3M4oQBQaW8Nxk/r/xjWatBKflAQ=="
+    },
+    "win32-x64-portable": {
+      "file": "zaoxiang-canvas-0.1.13-win-x64-portable.zip",
+      "sha256": "97709f83a402401e4c81b48ccf59913d315fd973ca172c18ebcd0e3bd22ec234",
+      "bytes": 101172432,
+      "signature": "eJar4KZyVMeZbZss3ao9W0xkoIuvO1ovJdK3jhqqPbJXSHZSD4UonA4Rsu/a1fpOGVGAUFvKoOP72OfBAs2CCg=="
+    }
+  },
+  "signature": "IjRhkwSEXE6AwlbewPQeg1v22NmhQ6O3bKAn+WVUS5WMLOcIyXYZpz9fz2Vn+M2X8kSuJBBRBaYv/pnXpa4hAQ=="
+}
