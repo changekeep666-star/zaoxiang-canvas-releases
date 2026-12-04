@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "appId": "cc.zaoxiang.canvas",
+  "version": "0.1.14",
+  "hash": "7dbbe926b7ca",
+  "minShellVersion": "0.1.4",
+  "publishedAt": "2026-12-04T05:33:54.200Z",
+  "critical": false,
+  "releaseNotes": "## 造像画布 v0.1.14 更新说明\n\n- 视频生成节点全面升级多出片方式联动：支持 8 种出片方式一键切换（基础参考、首尾帧过渡、15 秒横竖屏、20 秒横竖屏、30 秒横竖屏），切换时自动同步对应时长、清晰度与画幅默认值；仅在基础参考与首尾帧过渡模式展示自定义输出尺寸、采样步数与补帧等高级选项，并实时提示与拦截首尾帧及参考素材数量超限，避免无效提交。\n- 新增与升级多时长 1080P 视频模型矩阵：同步支持 4–30 秒标准版与全新 4–12 秒短时长版（支持最多 10 张参考图与更长参考音视频累计时长），老画布项目中的历史模型自动平滑兼容映射，零破坏打开。\n- 参考素材上传与模型切换体验优化：素材上传遇到限流时自动遵循系统建议等待时间完成平滑重试，并优化节点模型切换与历史配置升级收敛逻辑。",
+  "tag": "v0.1.14",
+  "hot": {
+    "modules": {
+      "app-core": {
+        "file": "app-core-21c6539d8e69.zxhot",
+        "sha256": "21c6539d8e69cb1ebc5fc02e36c3e057897353d1e111f537582dbcc6409434f6",
+        "bytes": 7893391,
+        "signature": "KmIfiUOHBiipeNpL5FFHYHsBg4XdF7OHVmrrSVYdpP0Rui6GMonzZ4KcSQmkhxJAccywCRmnddErJw5NmY8lDw=="
+      },
+      "web-ui": {
+        "file": "web-ui-2735f4efeae3.zxhot",
+        "sha256": "2735f4efeae371311291fefae937bd18b48f9329d5dd3567390057f38e16ae45",
+        "bytes": 5506916,
+        "signature": "VBU0iTnPE607yjalTmtOd2It3my/4bk/NMHxhorb97Ol5YD+AkVqynVwnDplZ5PqmXjkAMjU+NisWgOszu2oAQ=="
+      },
+      "plugins": {
+        "file": "plugins-7156406a899a.zxhot",
+        "sha256": "7156406a899a764e42bdd3d1733f30e7e67e960ea120203d2b105f560996015b",
+        "bytes": 5511381,
+        "signature": "aTlTadIm5Bdip+aSr96TW4Wye5BGBJCfThb47dqjJ7UhdXzPUmdd33IuxZzdt35c3zKLmF0nMFfA/D+uiL+fBA=="
+      },
+      "mcp": {
+        "file": "mcp-21885a7c4ad2.zxhot",
+        "sha256": "21885a7c4ad2acebb8c4cd4b4128946502e7c68e794dc72966ffdc73949e63d4",
+        "bytes": 330340,
+        "signature": "LguxUvd1Yf168oxaMlwxZomI7wxziagzN8gMGQQIfFW9fcngTQplo6mBdYwYWweHyRGMMruFErOwhKMtw0M+Cg=="
+      }
+    }
+  },
+  "signature": "pC9UhmNOhqE2PMKboO0dCw13d3zXzTqLc2mVv5mDgY6kbelvt6MdDanOslzCOseih7tJ+W5axoqiUz4Yd2ukAw=="
+}
