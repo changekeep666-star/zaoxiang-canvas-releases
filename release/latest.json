@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "appId": "cc.zaoxiang.canvas",
+  "version": "0.1.15",
+  "hash": "6b1f8a1dfcdb",
+  "minShellVersion": "0.1.4",
+  "publishedAt": "2026-12-05T09:39:11.135Z",
+  "critical": false,
+  "releaseNotes": "## 造像画布 v0.1.15 更新说明\n\n- 多设备与多客户端登录体验优化：支持同一账号在多台电脑或多个客户端同时保持在线，切换设备登录时自动无缝保持当前会话有效，不再频繁弹出「需重新登录」提示。\n- 账号余额查询、兑换码充值与应用授权续期更稳定：在凭证轮换场景下自动平滑切换备用会话完成续期与刷新，减少中断与重复登录。\n- 安全性增强：进一步收紧本地加密会话凭据与异常提示脱敏规则，全面保护账号隐私。",
+  "tag": "v0.1.15",
+  "hot": {
+    "modules": {
+      "app-core": {
+        "file": "app-core-17c8c6ef4ff4.zxhot",
+        "sha256": "17c8c6ef4ff4ecf6a69ac2ae093ffc37100d268cfbfc65c7aa52c864a40016ff",
+        "bytes": 7896108,
+        "signature": "Up6Nn0DKl/b9nmwqJ6gIX60rc4uswKlsBBz5XWiXX09sSBheqRoLj9/vYLfXGXmF4PmF4+IpAgxqnGzto3n2Cw=="
+      },
+      "web-ui": {
+        "file": "web-ui-ecb98b74e0a3.zxhot",
+        "sha256": "ecb98b74e0a371190832779479ebdac5f130a20fefa21e336318d874bcae3dd8",
+        "bytes": 5506865,
+        "signature": "4OTgu51pBIwTGmxDn7Px85CFfaQ7NE2K+fcHdu+J9fprHdN+/HC0O4n99RnWCfNrxYhFrufDrB5lTm9qzTW0CQ=="
+      },
+      "plugins": {
+        "file": "plugins-ebaf64251492.zxhot",
+        "sha256": "ebaf6425149226f52e0e70d8074550952a2f3c32ef76cc4f4da703ba63ad4553",
+        "bytes": 5511724,
+        "signature": "MsdrkqfLypG+wYpZb7AADSAz9NyMJDYngLzutvTkRfXI35BhmaPXVcYGPrFsXUadNpTvTC5MawythQE2pJhSAA=="
+      },
+      "mcp": {
+        "file": "mcp-21885a7c4ad2.zxhot",
+        "sha256": "21885a7c4ad2acebb8c4cd4b4128946502e7c68e794dc72966ffdc73949e63d4",
+        "bytes": 330340,
+        "signature": "LguxUvd1Yf168oxaMlwxZomI7wxziagzN8gMGQQIfFW9fcngTQplo6mBdYwYWweHyRGMMruFErOwhKMtw0M+Cg=="
+      }
+    }
+  },
+  "signature": "Hnfv8tO52fxH6PlWWfuX7WGxrrCe09dHlkG6rN/tKvKj0o2X9hvEfY4wKNx1u3NUxcM8CUWR7dYb+0w9q+grAQ=="
+}
