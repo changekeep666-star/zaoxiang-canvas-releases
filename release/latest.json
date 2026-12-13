@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "cc.zaoxiang.canvas",
+  "version": "0.1.17",
+  "hash": "2ctfytniy3mpr",
+  "minShellVersion": "0.1.4",
+  "publishedAt": "2026-12-13T04:06:10.327Z",
+  "critical": false,
+  "releaseNotes": "## 造像画布 v0.1.17 更新说明\n\n- 全站界面与视觉质感升级：优化暗房与宣纸双主题全站文字与按钮对比度，宣纸浅色下品牌标识采用松烟墨印章徽章托底；精简通用设置排版，外观、主题色、字号、圆角与语言切换一屏直达。\n- 画布与创作节点体验打磨：图片与视频节点操作条升级为两层收纳减少遮挡，统一生成参数表单并默认折叠高级选项；视频播放条采用全主题深色电影护底，3D 导演台、打光与多角度编辑器全面适配当前主题色并支持实时换肤响应。\n- AI 导演、工作台与稳定性增强：提升浅色模式下 AI 对话引导卡、用户气泡、思考过程与工具条层次区分；消除命令面板与参考图选择弹窗双层边框，精准对齐工作台底部操作栏，修复音频播放器缓存与多处窄屏响应式排版细节。",
+  "tag": "v0.1.17",
+  "hot": {
+    "modules": {
+      "app-core": {
+        "file": "app-core-bab9e8c73c14.zxhot",
+        "sha256": "bab9e8c73c148394345756439cb89338f224c67f66122185581cc18402a1b79b",
+        "bytes": 7848812,
+        "signature": "HAJm2DpFH29FfU7Qqm1QzyvC0wgPz27UqVrvKasu9uEFClHMaH8Y1mTmOBQ82tua+LJT/LNQ3jD7kIe1jAkJBg=="
+      },
+      "web-ui": {
+        "file": "web-ui-7c90c7d650ef.zxhot",
+        "sha256": "7c90c7d650ef9afeafbcd7711b4919a45c01283716059624f8c49bda81683674",
+        "bytes": 5512190,
+        "signature": "vwiV8unC9Tp1/oVwvmBOO0baqv5Vz6h35kzLEacSru0CVRPN/YRti2Idzjz+TSFDTYuQzVA05zmy/HLRnCppBw=="
+      },
+      "plugins": {
+        "file": "plugins-0d81c3814254.zxhot",
+        "sha256": "0d81c3814254d9e21afadc72f5b0475020b9a5a642c94d5f4b25ec88e43784fa",
+        "bytes": 5525446,
+        "signature": "l+HrzGGH6bXPIYTsX6c6z4GLpqxl84tSYiywJ7YpiUko5ea+W8ahzPlwAJPaDz9rnLoQyQ+dpNngIY5NfFLoDg=="
+      },
+      "mcp": {
+        "file": "mcp-8d300cd036d1.zxhot",
+        "sha256": "8d300cd036d1a470e7dc6b88690125a2336ceb12e19c9c52462f918f9c506ef9",
+        "bytes": 330340,
+        "signature": "IL2x0CiCII/Z+86LELFTmv55JC/NhI4PFU0ezD/lt14KV4li8twUKXX6prjnDsB56YOZFX48YQP1a53ukfA1Dw=="
+      }
+    }
+  },
+  "shells": {
+    "darwin-arm64": {
+      "file": "zaoxiang-canvas-0.1.17-mac-arm64.zip",
+      "sha256": "c7558dcfa7c3ffd50cbdf845913a2a557dfbbbd0d0d3e886acd017d7aa079d93",
+      "bytes": 77142889,
+      "signature": "75eLUYwZ4ldEK+uF1tGEkLKds6HuyNSlebphl9V6itJpHMo2h52SZ6hCjCWGGeiygpqExr/JLTkx6z+skDW/DA=="
+    },
+    "darwin-x64": {
+      "file": "zaoxiang-canvas-0.1.17-mac-x64.zip",
+      "sha256": "ceaf3202860e6d466d7df21de85a966d7e264dc00d873e3bb0fb89aad91eca21",
+      "bytes": 80187727,
+      "signature": "mujk1nZjQyzvF5nwtylQyHqPeAkUgm3bUXOdZK3qAEoyqjx8mK12nhyFgB47ohkWb71Wf0YEGu1kxsWADC+rAw=="
+    },
+    "win32-x64-setup": {
+      "file": "zaoxiang-canvas-0.1.17-Setup.exe",
+      "sha256": "3391a0dda7900149947e873330212ec7bfaa08b8a64083b942dfe46cfddd5a15",
+      "bytes": 32208945,
+      "signature": "rnE4/8mhjL4lYfIYp/TYZfPECnX1blzJQ4sMOuSGDgiYAgOdKsV8+GbvA0CSMHv3w9hUoGPD4OKZfit37wvtBA=="
+    },
+    "win32-x64-portable": {
+      "file": "zaoxiang-canvas-0.1.17-win-x64-portable.zip",
+      "sha256": "98982c34bf1bef77cc2b91fd52a4ad3355482df3ed5551c50f9a51aa7a729bb9",
+      "bytes": 101163137,
+      "signature": "2BbBUzWmDYDqTyHmMCRBob23xIXowtW8WaY0jT8p+TsiZ2Nb6MCYTi04jczjEC4K46AjJZEAjX9OhqfzcOUKCw=="
+    }
+  },
+  "signature": "1yjGcRMvw942vsuEY3lkju6Sdjo0/TXxqcuCTmo36kCObn270kf0NNf3VedQk85JVmI7z2VFUWV8+R+avpN8CA=="
+}
